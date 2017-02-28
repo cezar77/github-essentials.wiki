@@ -16,3 +16,5 @@ Here is a list of alternative installation methods.
 1. Use <https://duckduckgo.com> to search without being tracked.
 1. _This method is not fully tested_
 1. **Use your imagination!**
+
+***
